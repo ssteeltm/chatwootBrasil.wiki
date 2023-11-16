@@ -1,4 +1,4 @@
-## Setar no /home/chatwoot/chatwoot/.env
+Setar no /home/chatwoot/chatwoot/.env
 ```bash
 RACK_TIMEOUT_SERVICE_TIMEOUT=0
 ```
