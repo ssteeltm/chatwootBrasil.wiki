@@ -1,3 +1,6 @@
+Para desabilitar a aba todos no Chatwoot, execute os seguintes comandos:
+
+
 ```bash
 sudo -i -u chatwoot
 ```
