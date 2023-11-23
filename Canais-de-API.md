@@ -1,7 +1,7 @@
 Api's whatsapp com integração ao Chatwoot:
 
 
-### Quepasa
+### Quepasa 👌
 👉 https://github.com/nocodeleaks/quepasa
 
 ### WuzAPI
