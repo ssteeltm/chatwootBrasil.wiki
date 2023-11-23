@@ -1,8 +1,10 @@
-Este é o passo a passo de como utilizar corretamente o Disparador
+# Este é o passo a passo de como utilizar corretamente o Disparador #
 
 ***
 
 Este disparador foi desenvolvido por Arthur Ferroni e Hugo Sampaio.
+
+# Configurando o workflow #
 
 1 - Baixe o workflow [Aqui]
 
@@ -10,13 +12,15 @@ Este disparador foi desenvolvido por Arthur Ferroni e Hugo Sampaio.
 
 ![Captura de tela 2023-11-23 113701](https://github.com/ssteeltm/chatwootBrasil/assets/93339779/59c7d61a-4ac2-4034-8581-8d488eeda0b8)
 
-## IMPORTANTE: ##
+#### # # ## ###  IMPORTANTE: ###  
 Com o workflow importado, nos nodes do tipo Postgres, será preciso configurar as credenciais da base de dados do chatwoot, caso não tenha criado ainda, crie uma usando os dados do .env do chatwoot e atualize as credenciais.
 
 3 - No nó Set chamado de Dados Contato, defina o nome, identificador e numero de telefone do contato do disparador que será criado:
 ![image](https://github.com/ssteeltm/chatwootBrasil/assets/93339779/dd4d229f-9a06-4ce1-b1e5-ccb1c8b0cc27)
 
 4 - Feito isso, os passos no N8N já estão finalizados. Vamos agora para o ChatWoot.
+
+# Configurando o chatwoot #
 
 5 - No chatwoot, crie uma nova caixa de entrada do tipo SMS. Selecione o provedor Bandwidth.
    5.1 - Coloque as seguintes informações:
@@ -32,3 +36,20 @@ Com o workflow importado, nos nodes do tipo Postgres, será preciso configurar a
 # Funcionamento #
 
 A cada 30 segundos o workflow do n8n buscará por campanhas com o status Ativo (0), ao encontrar, uma conversa será criada no contato definido na qual será mostrado o progresso da campanha, ao concluir é enviado o relatório e a mensagem de finalização da campanha, a automação concluirá essa campanha e agendará ela para o horário definido, os disparos são feitos a cada 25 segundos.
+
+# Como criar uma campanha #
+
+![image](https://github.com/ssteeltm/chatwootBrasil/assets/93339779/743f3de4-2e99-452f-b301-db2a1f08d553)
+
+Defina:
+   * Título da campanha
+   * A mensagem
+   * Selecione a caixa do Disparador 
+   * O público que quer enviar (são utilizados os marcadores, adicione o marcador ao contato que quer enviar, selecione apenas **UM** marcador
+   * O horário que será enviado (se definido antes do atual, será enviado imediato)
+   * Para enviar algum anexo ao criar a campanha, use o item &anexo={link-do-anexo} USE NO FIM DA MENSAGEM(igual na foto).
+
+# Relatório da campanha: #
+![image](https://github.com/ssteeltm/chatwootBrasil/assets/93339779/66884465-594e-424a-a164-473cc8ddc7c9)
+
+
