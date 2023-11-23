@@ -1,1 +1,1 @@
-Bem vindo ao wiki chatwootBrasil
+Bem vindo á wiki ChatwootBrasil!
