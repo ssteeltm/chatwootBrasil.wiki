@@ -22,7 +22,7 @@ Com o workflow importado, nos nodes do tipo Postgres, será preciso configurar a
    5.1 - Coloque as seguintes informações:
 ![image](https://github.com/ssteeltm/chatwootBrasil/assets/93339779/c9c4025e-c2d1-4ba2-b912-dcd32fc82a01)
 
-6 -No item Chave API, coloque o ID da inbox onde está conectada a QuePasa. (é o número que está na URL - https://seu-dominio/app/accounts/2/settings/inboxes/2)
+6 -No item Chave API, coloque o ID da inbox onde está conectada a QuePasa. (é o número que está na URL - https://seu-dominio/app/accounts/{idconta}/settings/inboxes/{id inbox})
 6.1 - Se tiver mais de uma caixa da QuePasa e quiser ativá-la também, crie uma nova caixa de entrada do tipo do SMS do passo anteiror e altere a Chave de API para o novo ID.
 
 7 - Feitos esses passos, sua instalação está pronta, volte no n8n e ative o workflow dessa automação.
