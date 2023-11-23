@@ -4,9 +4,6 @@ Api's whatsapp com integração ao Chatwoot:
 ### Quepasa 👌
 👉 https://github.com/nocodeleaks/quepasa
 
-### WuzAPI
-👉 https://github.com/asternic/wuzapi
-
 ### UNOAPI
 👉 https://github.com/clairton/unoapi-cloud
 
