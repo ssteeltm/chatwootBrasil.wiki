@@ -16,7 +16,8 @@ Este disparador foi desenvolvido por Arthur Ferroni e Hugo Sampaio.
 Com o workflow importado, nos nodes do tipo Postgres, será preciso configurar as credenciais da base de dados do chatwoot, caso não tenha criado ainda, crie uma usando os dados do .env do chatwoot e atualize as credenciais.
 
 3 - No nó Set chamado de Dados Contato, defina o nome, identificador e numero de telefone do contato do disparador que será criado:
-![image](https://github.com/ssteeltm/chatwootBrasil/assets/93339779/dd4d229f-9a06-4ce1-b1e5-ccb1c8b0cc27)
+
+![image](https://github.com/ssteeltm/chatwootBrasil/assets/93339779/8a3ed2dd-9d2e-4903-995f-c0d3c5d350a9)
 
 4 - Feito isso, os passos no N8N já estão finalizados. Vamos agora para o ChatWoot.
 
