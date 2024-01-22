@@ -6,7 +6,7 @@ Este disparador foi desenvolvido por Arthur Ferroni e Hugo Sampaio.
 
 # Configurando o workflow #
 
-1 - Baixe o workflow [Aqui]
+1 - Baixe o workflow [[Aqui]](https://github.com/ssteeltm/chatwootBrasil/blob/31cf40fb6a2fdeaed19cc387500f56dc25abface/Campanha_CW_Quepasa.json)
 
 2 - Importe esse workflow em seu N8N:
 
