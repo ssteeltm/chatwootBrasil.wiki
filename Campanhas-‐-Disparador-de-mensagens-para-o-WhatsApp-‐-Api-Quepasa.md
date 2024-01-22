@@ -18,6 +18,8 @@ Com o workflow importado, nos nodes do tipo Postgres, será preciso configurar a
 3 - No nó Set chamado de Dados Contato, defina o nome, identificador e numero de telefone do contato do disparador que será criado:
 
 ![image](https://github.com/ssteeltm/chatwootBrasil/assets/93339779/8a3ed2dd-9d2e-4903-995f-c0d3c5d350a9)
+![image](https://github.com/ssteeltm/chatwootBrasil/assets/93339779/d004bc87-9421-4370-b82a-80041f80c5ab)
+
 
 4 - Feito isso, os passos no N8N já estão finalizados. Vamos agora para o ChatWoot.
 
