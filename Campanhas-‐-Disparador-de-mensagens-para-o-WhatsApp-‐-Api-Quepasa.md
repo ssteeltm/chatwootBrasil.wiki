@@ -48,7 +48,7 @@ Defina:
    * Título da campanha
    * A mensagem
    * Selecione a caixa do Disparador 
-   * O público que quer enviar (são utilizados os marcadores, adicione o marcador ao contato que quer enviar, selecione apenas **UM** marcador
+   * O público que quer enviar (são utilizados os marcadores, adicione o marcador ao contato que quer enviar
    * O horário que será enviado (se definido antes do atual, será enviado imediato)
    * Para enviar algum anexo ao criar a campanha, use o item &anexo={link-do-anexo} USE NO FIM DA MENSAGEM(igual na foto).
 
